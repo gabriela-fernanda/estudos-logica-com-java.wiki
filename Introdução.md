@@ -9,3 +9,18 @@ Se desejar mais detalhes sobre a história e as principais características do J
 
 [História do Java - Oracle](https://www.oracle.com/java/)
 [Documentação oficial do Java](https://docs.oracle.com/en/java/)
+
+# Configuração do Ambiente de Desenvolvimento
+
+Antes de iniciar, é necessário configurar o ambiente para desenvolver e executar códigos Java.
+
+### 1. Instalação do Java Development Kit (JDK)
+
+1. Acesse o site oficial do Java: [Downloads do JDK](https://www.oracle.com/java/technologies/javase-downloads.html).
+2. Baixe a última versão do JDK apropriada para o seu sistema operacional (Windows, macOS ou Linux).
+3. Durante a instalação, marque a opção para adicionar o JDK ao **PATH** do sistema.
+4. Para verificar se a instalação foi bem-sucedida, abra o terminal ou prompt de comando e digite:
+
+   ```bash
+   java -version
+O retorno esperado deve ser algo como java version "XX".
